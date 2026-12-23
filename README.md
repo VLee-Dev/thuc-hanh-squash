@@ -6,3 +6,4 @@ Du an thuc hanh Git Interactive Rebase.
 
 Module OrderService dung de quan ly don hang.
 Tai lieu huong dan OrderService.
+Commit thu nghiem rebase.
